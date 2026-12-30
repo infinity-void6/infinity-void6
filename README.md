@@ -2,7 +2,7 @@
 
 🎯 **About Me**
 I'm an M.S. Robotics student at the University of Michigan, Ann Arbor, focused on 3D perception, SLAM, and robot learning. Before UMich, I did my undergrad in Computer Science at SRMIST Chennai and worked as a Project Intern at IIT Madras and a Research Intern at IISER Bhopal.
-I enjoy working at the intersection of **robotics perception**, **machine learning**, and **computer vision** — from camera/LiDAR-based localization and SLAM to applying AI to real-world challenges in healthcare and biomedical research.
+I want to work on the different state-of-the-art approaches that are being applied in the subfield of Robotics - **Manipulation** - to solve some crazy optimization problems and probably to get a robot to do more than fold my clothes and make me coffee. 
 
 ---
 
