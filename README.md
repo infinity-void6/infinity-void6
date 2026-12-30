@@ -9,11 +9,10 @@ I want to work on the different state-of-the-art approaches that are being appli
 # 🚀 Skills
 
 - **Programming Languages:** Python, C++, JavaScript, C, SQL
-- **Robotics & Perception:** ROS 2, Nav2, OpenCV, AprilTag-based localization, 2D LiDAR SLAM
+- **Robotics & Perception:** ROS 2, Nav2, OpenCV, 
 - **AI/ML Frameworks:** PyTorch, Scikit-learn, Pandas, NumPy
 - **Systems & Deployment:** FastAPI, vLLM
-- **Tools & Databases:** Git, GitHub, Neo4j, MongoDB, PostgreSQL, SQLAlchemy, Milvus, ChromaDB, GraphQL, VSCode, Vim
-- **Special Focus:** SLAM \| Sensor Fusion \| Knowledge Graphs \| Retrieval-Augmented Generation (RAG) \| Self-Supervised Learning \| Computer Vision
+- **Tools & Databases:**  PostgreSQL, Milvus, ChromaDB,
 
 ---
 
